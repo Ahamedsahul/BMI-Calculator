@@ -175,7 +175,8 @@ button:hover {
 ```
 ## OUTPUT
 
-![alt text](image.png)
+<img width="1916" height="1027" alt="image" src="https://github.com/user-attachments/assets/07409e24-8e3a-410a-86d9-a906752e1556" />
+
 
 ## RESULT
 The BMI Calculator successfully takes user input for height and weight, performs the BMI calculation in real-time using React state and event handling, and displays the BMI value along with the corresponding health category.
